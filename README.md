@@ -1,11 +1,11 @@
 ## Hi, I'm Adithyan S ✨
 
-🔌 Electronics and Communication Engineering student at NSS College of Engineering<br/>
-🐍 Proficient in Python programming<br/>
-🎨 Skilled in design tools like Canva and Figma<br/>  
-🔧 Passionate about electronics projects and circuit design<br/>  
-🛠 Always exploring the intersection of tech, creativity, and innovation<br/>  
-📷 I share my work and insights on [Instagram](https://www.instagram.com/adith_yxn?igsh=cmJ4N3lldjBqZWNn&utm_source=qr)
+🔌 Electronics and Communication Engineering graduate from NSS College of Engineering
+💻 Building strong programming foundations in C, Python, and Data Structures & Algorithms
+🚀 Passionate about developing technical skills through hands-on learning and practical implementation
+🧠 Interested in problem-solving, software development, and exploring new technologies
+🛠 Always learning, building, and improving
+💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/adithyan-s-ece/)
 
 
 # 💻 Tech Stack:
