@@ -93,16 +93,6 @@
 
 ---
 
-## 📊 GitHub Statistics
-
-![](https://github-readme-stats.vercel.app/api?username=Adithyan-code&theme=merko&hide_border=false&include_all_commits=true&count_private=false)
-
-![](https://nirzak-streak-stats.vercel.app/?user=Adithyan-code&theme=merko&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Adithyan-code&theme=merko&hide_border=false&layout=compact)
-
----
-
 ## 🤝 Let's Connect
 
 💼 [LinkedIn](https://www.linkedin.com/in/adithyan-s-ece/)
