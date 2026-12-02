@@ -1,21 +1,116 @@
-## Hi, I'm Adithyan S ✨
 
-🔌 Electronics and Communication Engineering graduate from NSS College of Engineering
-💻 Building strong programming foundations in C, Python, and Data Structures & Algorithms
-🚀 Passionate about developing technical skills through hands-on learning and practical implementation
-🧠 Interested in problem-solving, software development, and exploring new technologies
-🛠 Always learning, building, and improving
+# Hi there, I'm Adithyan S 👋
+
+### Electronics & Communication Engineering Graduate | C Programmer | Embedded Systems & AI/ML Enthusiast
+
+🎓 Electronics and Communication Engineering graduate from **NSS College of Engineering, Palakkad**.
+
+💻 Currently pursuing an intensive **Advanced Embedded Systems Training Program at Emertxe**, strengthening my programming and system-level development skills.
+
+🚀 Passionate about problem-solving, writing optimized code, understanding system internals, and building practical engineering solutions.
+
+🧠 Interested in Embedded Systems, Edge Computing, TinyML, Artificial Intelligence, and Software Development.
+
+🏆 Received multiple Spot Awards for logical thinking, problem-solving, and optimized solutions across projects.
+
+📌 Successfully cleared Emertxe's internal Placement Evaluation Test (PET), qualifying for placement opportunities.
+
 💼 Connect with me on [LinkedIn](https://www.linkedin.com/in/adithyan-s-ece/)
 
+---
 
-# 💻 Tech Stack:
-![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Adithyan-code&theme=merko&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Adithyan-code&theme=merko&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Adithyan-code&theme=merko&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 💻 Tech Stack
+
+### Programming Languages
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Core Computer Science
+![Data Structures](https://img.shields.io/badge/Data%20Structures-00599C?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/Algorithms-FF6F00?style=for-the-badge)
+![Pointers](https://img.shields.io/badge/Pointers-6A5ACD?style=for-the-badge)
+![File Handling](https://img.shields.io/badge/File%20Handling-4479A1?style=for-the-badge)
+![Dynamic Memory Allocation](https://img.shields.io/badge/Dynamic%20Memory%20Allocation-795548?style=for-the-badge)
+
+### AI / Machine Learning
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white)
+
+### Embedded Systems & Hardware
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi&logoColor=white)
+
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+
+### Design & Creativity
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Adithyan-code&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 Projects
+
+### C Programming
+- **Address Book** – Contact management application using structures, pointers, and file handling.
+- **MP3 Tag Reader & Editor** – Reads and modifies MP3 metadata using file operations.
+- **Image Steganography** – Hides secret information within BMP image files.
+- **Lexical Analyser** – Identifies and classifies tokens in C source files.
+
+### Data Structures & Algorithms
+- **Arbitrary Precision Calculator (APC)** – Performs arithmetic operations on large numbers beyond standard data type limits.
+- **Inverted Search** – Implements an inverted index to efficiently search words across multiple files. *(In Progress)*
+
+### Artificial Intelligence & Machine Learning
+- **Garbage Classification** – Supervised machine learning project for classifying waste categories.
+- **AI-Based Personalized Learning Platform** – Exploring personalized learning using AI/ML techniques.
+
+---
+
+## 📚 Currently Learning
+
+- Microcontrollers and Embedded Systems
+- C++ Programming
+- Linux Internals
+- System Programming
+- Advanced Data Structures and Algorithms
+- Edge Computing and TinyML
+
+---
+
+## 🏆 Achievements
+
+- Successfully cleared the **Placement Evaluation Test (PET)** at Emertxe.
+- Received multiple **Spot Awards** for logical thinking, problem-solving, and optimized project implementations.
+- Active IEEE member with experience in technical projects and collaborative activities.
+- Participated in IEEE Hack4Good and worked on social-impact-oriented projects.
+
+---
+
+## 📊 GitHub Statistics
+
+![](https://github-readme-stats.vercel.app/api?username=Adithyan-code&theme=merko&hide_border=false&include_all_commits=true&count_private=false)
+
+![](https://nirzak-streak-stats.vercel.app/?user=Adithyan-code&theme=merko&hide_border=false)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Adithyan-code&theme=merko&hide_border=false&layout=compact)
+
+---
+
+## 🤝 Let's Connect
+
+💼 [LinkedIn](https://www.linkedin.com/in/adithyan-s-ece/)
+
+💻 [GitHub](https://github.com/Adithyan-code)
+
+---
+
+<p align="center">
+  <i>Building skills, solving problems, and learning something new every day.</i>
+</p>
